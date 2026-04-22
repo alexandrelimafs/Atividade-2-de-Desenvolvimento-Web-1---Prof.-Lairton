@@ -1,0 +1,48 @@
+/* 1. Seletor de Tag: afeta o corpo todo */
+body {
+    background-color: #f0f4f8; /* Cor de fundo leve */
+    font-family: Arial, sans-serif; /* Fonte sem serifa para melhor leitura */
+    color: #333; /* Cor do texto cinza escuro */
+    text-align: center;
+}
+
+/* 2. Seletor de Tag: estilizando o título */
+h1 {
+    color: #1bbc53; 
+    margin-top: 50px;
+}
+
+/* 3. Seletor de Classe: estilizando uma "caixa" (card) */
+.cartao {
+    background-color: white;
+    border: 2px solid #0066cc;
+    border-radius: 10px; /* Bordas arredondadas */
+    width: 300px;
+    margin: 20px auto; /* Centraliza a div */
+    padding: 15px;
+}
+
+ul {
+    list-style: none; /* Remove as bolinhas da lista */
+    padding: 0;
+}
+
+/* 3. Seletor de Classe: estilizando uma "caixa" (card) */
+.cartao-soft-skills {
+    background-color: ghostwhite;
+    border: 3px solid #228B33;
+    border-radius: 20px; /* Bordas arredondadas */
+    width: 400px;
+    margin: 30px auto; /* Centraliza a div */
+    padding: 25px;
+}
+
+/* 3. Seletor de Classe: estilizando uma "caixa" (card) */
+.cartao-hard-skills {
+    background-color: floralwhite;
+    border: 4px solid #FFD700;
+    border-radius: 30px; /* Bordas arredondadas */
+    width: 500px;
+    margin: 40px auto; /* Centraliza a div */
+    padding: 35px;
+}
